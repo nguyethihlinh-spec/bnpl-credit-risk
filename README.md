@@ -13,6 +13,3 @@ python bnpl_credit_risk.py
 ```
 Toàn bộ kết quả thực nghiệm (bảng CSV, biểu đồ PNG và `summary.json`) được lưu trong tệp nén `outputs.zip`.
 Đặt `FAST_MODE = True` ở đầu tệp mã nguồn nếu muốn chạy thử nghiệm nhanh trên mẫu con.
-
-## Môi trường
-Python 3.10 trở lên; khuyến nghị tối thiểu 16 GB RAM khi chạy toàn bộ dữ liệu.
